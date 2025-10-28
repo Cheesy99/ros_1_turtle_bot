@@ -1,0 +1,4 @@
+<launch>
+  <test test-name="test_public" pkg="turtlebot3_ik_solver_exercise" type="test_public.py" />
+  <test test-name="test_private" pkg="turtlebot3_ik_solver_exercise" type="test_private.py" />
+</launch>
