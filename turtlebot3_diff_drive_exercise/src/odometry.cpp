@@ -7,10 +7,6 @@
 namespace turtlebot3
 {
 Odometry::Odometry(ros::NodeHandle& nh, size_t rolling_window_size)
-  : last_yaw_(0.0)
-  , velocity_rolling_window_size_(rolling_window_size)
-  , linear_acc_(RollingWindow::window_size = rolling_window_size)
-  , angular_acc_(RollingWindow::window_size = rolling_window_size)
 {
   odom_msg_.header.frame_id = nh.param("diff_drive/odom_frame", std::string("odom"));
   odom_msg_.child_frame_id = nh.param("diff_drive/base_frame", std::string("base_footprint"));

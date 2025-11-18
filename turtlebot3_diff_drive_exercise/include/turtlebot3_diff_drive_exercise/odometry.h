@@ -35,6 +35,8 @@ public:
 
 protected:
 
+  sensor_msgs::JointState::ConstPtr last_joint_state_msg_;
+
   // | ----- Put new member variables here ----- |
   // v                                           v
 
