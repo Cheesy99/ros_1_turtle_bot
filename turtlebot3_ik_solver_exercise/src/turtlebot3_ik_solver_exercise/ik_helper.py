@@ -2,10 +2,9 @@
 
 import math
 import numpy as np
-from numpy import linalg
-from numpy.core.fromnumeric import shape
 
 from turtlebot3_ik_solver_exercise.turtle_arm import turtle_arm_dh
+
 
 def normalize_angles(angles):
   '''
@@ -17,21 +16,21 @@ def normalize_angles(angles):
   OUTPUT
     angles_normalized   (List) Array of normalized angles
   '''
-  
+
   angles_normalized = angles
 
   if isinstance(angles, list):
     for i in range(len(angles_normalized)):
-      angles_normalized[i] = np.mod(np.mod(angles_normalized[i], 2.0*math.pi) + 2.0*math.pi, 2.0*math.pi)  
+      angles_normalized[i] = np.mod(np.mod(angles_normalized[i], 2.0 * math.pi) + 2.0 * math.pi, 2.0 * math.pi)
       for angle_normalized in np.nditer(angles_normalized[i], op_flags=['readwrite']):
         if angle_normalized > math.pi:
           angle_normalized -= 2.0 * math.pi
   else:
-    angles_normalized = np.mod(np.mod(angles_normalized, 2.0*math.pi) + 2.0*math.pi, 2.0*math.pi)
+    angles_normalized = np.mod(np.mod(angles_normalized, 2.0 * math.pi) + 2.0 * math.pi, 2.0 * math.pi)
     for angle_normalized in np.nditer(angles_normalized, op_flags=['readwrite']):
       if angle_normalized > math.pi:
         angle_normalized -= 2.0 * math.pi
-      
+
   return angles_normalized
 
 
@@ -46,19 +45,20 @@ def get_tcp_position(TM):
       TM[i]:   [4x4]  Transformation matrix (2D python array)
                       of the (i+1)-th robot link with regard to the base
     OUTPUT
-      p:       [3x1]  Endeffector possition with regard to the base
+      p:       [3x1]  Ende effector position with regard to the base
   '''
   # initialize return value
   p = np.zeros((3, 1))
 
   # | Implement your code here |
   # v                          v
-
-  
-
+  lastTransformation = TM[0]
+  for matrix in TM[1:]:
+    lastTransformation = lastTransformation @ matrix
   # ^                          ^
   # | -------- End ----------- |
-  
+  p = lastTransformation[:3, 3:4]
+
   return p
 
 
@@ -85,10 +85,31 @@ def compute_transformation_dh(dh, q):
 
   # | Implement your code here |
   # v                          v
+  theta_z = float(dh["theta"])
+  d_z = float(dh["d"])
+  a_x = float(dh["a"])
+  alpha_x = float(dh["alpha"])
+  is_prismatic_joint = int(dh['rho']) == 0
 
-  
+  if is_prismatic_joint:
+    d_z += q
+  else:
+    theta_z += q
+
+
+  z = np.array([[np.cos(theta_z), -np.sin(theta_z), 0, 0],
+                [np.sin(theta_z), np.cos(theta_z), 0, 0],
+                [0, 0, 1, d_z],
+                [0, 0, 0, 1]])
+
+  x = np.array([[1, 0, 0, a_x],
+                [0, np.cos(alpha_x), -np.sin(alpha_x), 0],
+                [0, np.sin(alpha_x), np.cos(alpha_x), 0],
+                [0, 0, 0, 1]])
+
+  T = z @ x
 
   # ^                          ^
   # | -------- End ----------- |
-  
+
   return T

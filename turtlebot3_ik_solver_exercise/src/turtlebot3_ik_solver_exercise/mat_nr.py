@@ -12,7 +12,7 @@ def mat_nr():
     '''
     #-- Hier bitte als erstes die vollständigen Namen und Matrikelnummern aller Autoren eintragen!
 
-    m = [["<NAME>",0],
+    m = [["Tobias Chisi", 2247874],
          ["<NAME>",0],
          ["<NAME>",0]]
 

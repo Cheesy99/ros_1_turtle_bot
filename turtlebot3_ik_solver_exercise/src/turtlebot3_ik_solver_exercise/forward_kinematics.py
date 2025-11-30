@@ -17,7 +17,7 @@ def forward_kinematics_dh(dh, q):
   INPUT
     dh                     List containing the dictionaries with four DH-Parameter and one joint type
     dh[i]["theta"]  [1x1]  DH-Parameter theta of link i+1
-    dh[i]["d"]      [1x1]  DH-Parameter d of link i+1 
+    dh[i]["d"]      [1x1]  DH-Parameter d of link i+1
     dh[i]["a"]      [1x1]  DH-Parameter a of link i+1
     dh[i]["alpha"]  [1x1]  DH-Parameter alpha of link i+1
     dh[i]["rho"]    [1x1]  Joint type (0 = prismatic, 1 = revolute)
@@ -33,9 +33,10 @@ def forward_kinematics_dh(dh, q):
 
   # | Implement your code here |
   # v                          v
+  for i,param in enumerate(dh):
+    result = compute_transformation_dh(param, q[i])
+    TM.append(result)
 
-  
-  
   # ^                          ^
   # | -------- End ----------- |
 
