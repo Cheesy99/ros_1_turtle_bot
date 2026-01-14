@@ -40,7 +40,7 @@ std::vector<Detector::BallPercept> Detector::convert2dTo3d(const std::vector<Det
   /// | Implement your code here |
   /// v                          v
   
-  return std::vector<Detector::Ball2d>();
+  return std::vector<Detector::BallPercept>();
 }
 std::vector<Detector::BallPercept> Detector::detectBalls(const cv::Mat& img, const ros::Time& stamp)
 {
