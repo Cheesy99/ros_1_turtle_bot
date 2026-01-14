@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="update_rate" default="30" />
+  <arg name="show_debug_img" default="false" />
+  <arg name="config_file" default="ball_tracking_config_logitech.yaml" />
+  <arg name="zero_velocity_model" default="false" />
+
+  <!-- start ball tracking node -->
+  <node name="ball_tracking" pkg="turtlebot3_ball_tracking_exercise" type="ball_tracking_node" output="screen">
+    <!-- load config into parameter server -->
+    <rosparam file="$(find turtlebot3_ball_tracking_exercise)/config/$(arg config_file)" command="load" />
+    <param name="update_rate"            type="int"      value="$(arg update_rate)" />
+    <param name="img_output_path"        type="string"   value="$(find turtlebot3_ball_tracking_exercise)/img/" />
+    <param name="show_debug_img"         type="boolean"  value="$(arg show_debug_img)" />
+    <param name="zero_velocity_model"    type="boolean"  value="$(arg zero_velocity_model)" />
+  </node>
+
+  <!-- start ball model vis node -->
+  <node name="turtlebot3_ball_model_vis" pkg="turtlebot3_ball_tracking_exercise" type="ball_model_vis_node" />
+</launch>

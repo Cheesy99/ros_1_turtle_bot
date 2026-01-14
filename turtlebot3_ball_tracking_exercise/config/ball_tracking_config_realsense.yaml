@@ -1,0 +1,24 @@
+world_frame: world
+tracking_frame: world
+optical_frame: camera_rgb_optical_frame
+image_topic: sensor/camera/rgb/image_rect_color
+camera_info_topic: sensor/camera/rgb/camera_info
+
+# set resolution of processed image (input image will be downscaled keeping aspect ratio)
+width:  640
+height: 480
+
+ball_diameter: 0.064 # [m] diameter of tennis ball
+
+max_age: 2.0    # [s] maximum time before an non-update ball will be deleted
+
+write_debug_img: false
+
+# HSV threshold values - Balls in this color range will be detected
+hsv_filter:
+  min_hue:   3    # min hue value [0..180]; just divide real hue by 2
+  max_hue:  25    # max hue value [0..180]; just divide real hue by 2
+  min_sat:  70    # min saturation [0..255]
+  max_sat: 255    # max saturation [0..255]
+  min_val: 110    # min value (intensity) [0..255]
+  max_val: 255    # max value (intensity) [0..255]
