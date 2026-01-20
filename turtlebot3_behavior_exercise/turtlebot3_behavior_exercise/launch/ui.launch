@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="ns" default="turtlebot3" />
+
+  <include file="$(find turtlebot3_ui_launch)/launch/ocs.launch">
+    <arg name="ns" value="$(arg ns)" />
+    <arg name="rqt_perspective_path" value="$(find turtlebot3_ui_launch)/config/rqt/default_sim.perspective" />
+    <arg name="rviz_profile_path" default="$(find turtlebot3_behavior_exercise)/config/behavior.rviz" />
+  </include>
+</launch>

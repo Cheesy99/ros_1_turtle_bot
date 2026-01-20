@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="robot_name" default="turtlebot3" />
+
+  <!-- start FlexBE OCS -->
+  <include file="$(find flexbe_app)/launch/flexbe_ocs.launch" ns="$(arg robot_name)" />
+</launch>

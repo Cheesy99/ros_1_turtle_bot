@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="robot_name" default="turtlebot3" />
+  <arg name="paused" default="True" />
+  <arg name="ground_truth" default="True" />
+  <arg name="gazebo_gui" default="True" />
+  <arg name="world" default ="arena_2018"/>
+  <!-- start simulation -->
+  <include file="$(find tuda_turtlebot3_gazebo)/launch/$(arg world).launch">
+    <arg name="robot_name" value="$(arg robot_name)" />
+    <arg name="ground_truth" value="$(arg ground_truth)" />
+    <arg name="gazebo_gui" value="$(arg gazebo_gui)" />
+    <arg name="start_onboard" value="True" />
+    <arg name="paused" value="$(arg paused)" />
+  </include>
+
+  <!-- launch onboard software -->
+  <include file="$(find turtlebot3_behavior_exercise)/launch/onboard.launch">
+    <arg name="ground_truth" value="$(arg ground_truth)" />
+  </include>
+</launch>
