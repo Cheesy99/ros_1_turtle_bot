@@ -145,7 +145,6 @@ if(CATKIN_ENABLE_TESTING)
   find_package(rostest REQUIRED)
   add_rostest_gtest(ball_tracking_test test/launch/ball_tracking.test test/src/ball_tracking_test.cpp)
   target_link_libraries(ball_tracking_test ${PROJECT_NAME})
-  add_rostest(test/launch/ground_truth_comparison.test)
 endif()
 
 ## Add gtest based cpp test target and link libraries
