@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<behavior name="example_turtlebot3">
+
+	<executable package_path="flexbe_behaviors.example_turtlebot3_sm" class="example_turtlebot3SM" />
+	<tagstring>demo</tagstring>
+	<author>Alexander Stumpf</author>
+	<date>Fri Jan 19 2018</date>
+	<description>
+		Example for TurtleBot3 robot
+	</description>
+
+
+	<!-- Contained Behaviors -->
+
+	<!-- Available Parameters -->
+
+</behavior>

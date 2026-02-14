@@ -1,0 +1,17 @@
+//=================================================================
+// TU Darmstadt, FB Informatik, FG SIM
+// Robotik
+//-----------------------------------------------------------------
+// Student: <HIER BITTE IHREN NAMEN EINTRAGEN>
+// Matrikelnummer: <UND HIER DIE MATRIKELNUMMER>
+//=================================================================
+
+//-----------------------------------------------------------------
+//-- Bitte tragen Sie nachstehend Ihren vollständigen Namen und
+//   Natrikelnummer und danach die anderen Gruppenmitglieder ein!
+//-----------------------------------------------------------------
+
+
+Name 1: <NAME>, Matrikelnummer 1: 0
+Name 2: <NAME>, Matrikelnummer 2: 0
+Name 3: <NAME>, Matrikelnummer 3: 0

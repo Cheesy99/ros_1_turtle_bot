@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<behavior name="move_arm">
+
+	<executable package_path="flexbe_behaviors.move_arm_sm" class="move_armSM" />
+	<tagstring>manipulation, planning, arm</tagstring>
+	<author>Alexander Stumpf</author>
+	<date>Sun Jan 21 2018</date>
+	<description>
+		Plans and executes arm trajectory based on given endeffector pose.
+	</description>
+
+
+	<!-- Contained Behaviors -->
+
+	<!-- Available Parameters -->
+
+</behavior>

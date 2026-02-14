@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="ns" default="turtlebot3" />
+
+  <include file="$(find turtlebot3_onboard_launch)/launch/flexbe.launch">
+    <arg name="ns" value="$(arg ns)" />
+  </include>
+</launch>

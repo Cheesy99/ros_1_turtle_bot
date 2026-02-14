@@ -1,0 +1,341 @@
+{
+  "keys": {},
+  "groups": {
+    "pluginmanager": {
+      "keys": {
+        "running-plugins": {
+          "type": "repr",
+          "repr": "{u'turtlebot3_rqt_widgets/WheelControlPlugin': [1], u'rqt_joint_trajectory_controller/JointTrajectoryController': [1], u'turtlebot3_rqt_widgets/ManipulatorArmPlugin': [1], u'turtlebot3_rqt_widgets/TorqueModePlugin': [1], u'turtlebot3_rqt_widgets/BatteryStatusPlugin': [1], u'turtlebot3_rqt_widgets/DiffDriveControlPlugin': [1]}"
+        }
+      },
+      "groups": {
+        "plugin__turtlebot3_rqt_widgets__ManipulatorArmPlugin__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__ManipulatorArmUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'ManipulatorArm'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__rqt_rviz__RViz__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "u'true'"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'RViz[*]'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__turtlebot3_rqt_widgets__DiffDriveControlPlugin__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u''"
+                }
+              },
+              "groups": {}
+            },
+            "dock_widget__DiffDriveControlUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'DiffDriveControl'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__turtlebot3_rqt_widgets__BatteryStatusPlugin__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u''"
+                }
+              },
+              "groups": {}
+            },
+            "dock_widget__BatteryStatusUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'BatteryStatus'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__rqt_publisher__Publisher__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__PublisherWidget": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "u'true'"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'Message Publisher'"
+                }
+              },
+              "groups": {}
+            },
+            "plugin": {
+              "keys": {
+                "publishers": {
+                  "type": "repr",
+                  "repr": "u\"[{'topic_name': '/turtlebot3/joints/dynamixel_arm_control/set_torque', 'type_name': 'std_msgs/Bool', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/dynamixel_arm_control/set_torque/data': 'True'}, 'publisher_id': 0, 'counter': 0}, {'topic_name': '/turtlebot3/joints/arm_joint_1_position/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/arm_joint_1_position/command/data': '1'}, 'publisher_id': 1, 'counter': 0}, {'topic_name': '/turtlebot3/joints/arm_joint_2_position/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/arm_joint_2_position/command/data': '0'}, 'publisher_id': 2, 'counter': 0}, {'topic_name': '/turtlebot3/joints/wheel_left_controller/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/wheel_left_controller/command/data': '20.0'}, 'publisher_id': 3, 'counter': 0}, {'topic_name': '/turtlebot3/joints/wheel_right_controller/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/wheel_right_controller/command/data': '0.0'}, 'publisher_id': 4, 'counter': 0}, {'topic_name': '/turtlebot3/joints/gripper_servo_position/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/gripper_servo_position/command/data': '0'}, 'publisher_id': 5, 'counter': 0}, {'topic_name': '/turtlebot3/joints/gripper_servo_effort/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/gripper_servo_effort/command/data': '-5'}, 'publisher_id': 6, 'counter': 0}, {'topic_name': '/turtlebot3/joints/arm_joint_3_effort/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/arm_joint_3_effort/command/data': '-4'}, 'publisher_id': 7, 'counter': 0}, {'topic_name': '/turtlebot3/joints/wheel_left_controller/command', 'type_name': 'std_msgs/Float64', 'enabled': False, 'rate': 1.0, 'expressions': {u'/turtlebot3/joints/wheel_left_controller/command/data': '10.0'}, 'publisher_id': 8, 'counter': 0}, {'type_name': 'std_msgs/Float64', 'topic_name': '/gazebo/turtlebot3/joints/gripper_servo_joint_position/command', 'enabled': False, 'rate': 1.0, 'expressions': {u'/gazebo/turtlebot3/joints/gripper_servo_joint_position/command/data': '0.0'}, 'publisher_id': 9, 'counter': 0}, {'type_name': 'std_msgs/Float64', 'topic_name': '/gazebo/turtlebot3/joints/arm_joint_4_position/command', 'enabled': False, 'rate': 1.0, 'expressions': {u'/gazebo/turtlebot3/joints/arm_joint_4_position/command/data': '1.0'}, 'publisher_id': 10, 'counter': 0}]\""
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__turtlebot3_rqt_widgets__WheelControlPlugin__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u''"
+                }
+              },
+              "groups": {}
+            },
+            "dock_widget__WheelControlUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'WheelControl'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__rqt_joint_trajectory_controller__JointTrajectoryController__1": {
+          "keys": {},
+          "groups": {
+            "plugin": {
+              "keys": {
+                "jtc_name": {
+                  "type": "repr",
+                  "repr": "[]"
+                },
+                "cm_ns": {
+                  "type": "repr",
+                  "repr": "[]"
+                }
+              },
+              "groups": {}
+            },
+            "dock_widget__JointTrajectoryControllerUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'Joint trajectory controller'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__rqt_tf_tree__RosTfTree__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__RosTfTreeUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "u'true'"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'TF Tree'"
+                }
+              },
+              "groups": {}
+            },
+            "plugin": {
+              "keys": {
+                "highlight_connections_check_box_state": {
+                  "type": "repr",
+                  "repr": "u'true'"
+                },
+                "auto_fit_graph_check_box_state": {
+                  "type": "repr",
+                  "repr": "u'true'"
+                }
+              },
+              "groups": {}
+            }
+          }
+        },
+        "plugin__turtlebot3_rqt_widgets__TorqueModePlugin__1": {
+          "keys": {},
+          "groups": {
+            "dock_widget__TorqueModeUi": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u'TorqueMode'"
+                }
+              },
+              "groups": {}
+            },
+            "dock_widget__": {
+              "keys": {
+                "dockable": {
+                  "type": "repr",
+                  "repr": "True"
+                },
+                "parent": {
+                  "type": "repr",
+                  "repr": "None"
+                },
+                "dock_widget_title": {
+                  "type": "repr",
+                  "repr": "u''"
+                }
+              },
+              "groups": {}
+            }
+          }
+        }
+      }
+    },
+    "mainwindow": {
+      "keys": {
+        "geometry": {
+          "type": "repr(QByteArray.hex)",
+          "repr(QByteArray.hex)": "b'01d9d0cb000200000000016e00000092000004450000043d0000016e000000ae000004450000043d00000001000000000780'",
+          "pretty-print": "     n   E = n   E =     "
+        },
+        "state": {
+          "type": "repr(QByteArray.hex)",
+          "repr(QByteArray.hex)": "b'000000ff00000000fd0000000100000003000002d80000037afc0100000006fb0000004c007200710074005f00740066005f0074007200650065005f005f0052006f0073005400660054007200650065005f005f0031005f005f0052006f0073005400660054007200650065005500690100000000000003a00000000000000000fb00000058007200710074005f007000750062006c00690073006800650072005f005f005000750062006c00690073006800650072005f005f0031005f005f005000750062006c006900730068006500720057006900640067006500740100000000000004cd0000000000000000fc000000000000016f0000012800fffffffa000000000100000002fb000000820074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f004d0061006e006900700075006c00610074006f007200410072006d0050006c007500670069006e005f005f0031005f005f004d0061006e006900700075006c00610074006f007200410072006d005500690100000000ffffffff000000e800fffffffb000000b4007200710074005f006a006f0069006e0074005f007400720061006a006500630074006f00720079005f0063006f006e00740072006f006c006c00650072005f005f004a006f0069006e0074005400720061006a006500630074006f007200790043006f006e00740072006f006c006c00650072005f005f0031005f005f004a006f0069006e0074005400720061006a006500630074006f007200790043006f006e00740072006f006c006c00650072005500690100000000000001b30000012800fffffffb00000026007200710074005f007200760069007a005f005f005200560069007a005f005f0031005f005f01000000000000073f0000000000000000fc00000270000001660000000000fffffffc0200000004fb0000005a0074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f0054006f0072007100750065004d006f006400650050006c007500670069006e005f005f0031005f005f0100000000000000720000000000000000fb0000005e0074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f0057006800650065006c0043006f006e00740072006f006c0050006c007500670069006e005f005f0031005f005f0100000078000001b20000000000000000fb000000660074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f0044006900660066004400720069007600650043006f006e00740072006f006c0050006c007500670069006e005f005f0031005f005f01000002300000012e0000000000000000fb000000600074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f00420061007400740065007200790053007400610074007500730050006c007500670069006e005f005f0031005f005f01000003640000008a0000000000000000fc00000175000001630000012500fffffffc0200000004fb000000720074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f0054006f0072007100750065004d006f006400650050006c007500670069006e005f005f0031005f005f0054006f0072007100750065004d006f006400650055006901000000000000007c0000007c00fffffffb0000007a0074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f0057006800650065006c0043006f006e00740072006f006c0050006c007500670069006e005f005f0031005f005f0057006800650065006c0043006f006e00740072006f006c005500690100000082000001230000009400fffffffb0000008a0074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f0044006900660066004400720069007600650043006f006e00740072006f006c0050006c007500670069006e005f005f0031005f005f0044006900660066004400720069007600650043006f006e00740072006f006c0055006901000001ab0000013b000000b200fffffffb0000007e0074007500720074006c00650062006f00740033005f007200710074005f0077006900640067006500740073005f005f00420061007400740065007200790053007400610074007500730050006c007500670069006e005f005f0031005f005f00420061007400740065007200790053007400610074007500730055006901000002ec0000008e0000005b00ffffff000002d80000000000000004000000040000000800000008fc00000001000000030000000100000036004d0069006e0069006d0069007a006500640044006f0063006b00570069006400670065007400730054006f006f006c0062006100720000000000ffffffff0000000000000000'",
+          "pretty-print": "                 Lrqt_tf_tree__RosTfTree__1__RosTfTreeUi          Xrqt_publisher__Publisher__1__PublisherWidget            o (                                                                                                                                                                                     (                           ?                 Zturtlebot3_rqt_widgets__TorqueModePlugin__1__          ^turtlebot3_rqt_widgets__WheelControlPlugin__1__          fturtlebot3_rqt_widgets__DiffDriveControlPlugin__1__          `turtlebot3_rqt_widgets__BatteryStatusPlugin__1__          u c %                                                                    | |                                                                     #                                                                               ;                                                                           [                                                          "
+        }
+      },
+      "groups": {
+        "toolbar_areas": {
+          "keys": {
+            "MinimizedDockWidgetsToolbar": {
+              "type": "repr",
+              "repr": "8"
+            }
+          },
+          "groups": {}
+        }
+      }
+    }
+  }
+}

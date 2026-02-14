@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="ns" default="turtlebot3" />
+  
+  <group ns="$(arg ns)">
+    <!-- load config into parameter server -->
+    <rosparam file="$(find turtlebot3_ball_tracking_exercise)/config/ball_tracking_config_logitech.yaml" command="load" />
+    <test test-name="ball_tracking_test" pkg="turtlebot3_ball_tracking_exercise" type="ball_tracking_test" />
+  </group>
+</launch>
+

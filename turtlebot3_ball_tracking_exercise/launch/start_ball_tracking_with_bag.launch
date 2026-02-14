@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="ns" default="turtlebot3" />
+  <arg name="bag" default="ball_obstacle.bag" />
+  <arg name="loop" default="False"/>
+  <arg name="rate" default="1"/>
+  <arg name="pause" default="False"/>
+  
+  <arg name="loop_param" value="" unless="$(arg loop)"/>
+  <arg name="loop_param" value="-l" if="$(arg loop)"/>
+  <arg name="pause_param" value="" unless="$(arg pause)"/>
+  <arg name="pause_param" value="--pause" if="$(arg pause)"/>
+  <arg name="config_file" value="ball_tracking_config_logitech.yaml"/>
+
+
+  <param name="use_sim_time" value="True"/>
+  
+  <!-- start bag file -->
+  <arg name="bag_topic_remaps" value="/tf:=/tf_trash /tf_static:=/tf_static_trash"/>
+  <node pkg="rosbag" type="play" name="rosbag_play" args="--clock $(find turtlebot3_ball_tracking_exercise)/bags/$(arg bag) $(arg loop_param) $(arg pause_param) -r $(arg rate) $(arg bag_topic_remaps)"/>
+
+  <!-- start ball tracking node -->
+  <include file="$(find turtlebot3_ball_tracking_exercise)/launch/ball_tracking.launch" ns="$(arg ns)">
+    <arg name="show_debug_img" value="true" />
+    <arg name="config_file" value="$(arg config_file)" />
+  </include>
+
+  <!-- start static tf publisher -->
+  <node name="camera_optical_frame_tf_publisher" pkg="tf2_ros" type="static_transform_publisher" args="0, 0, 0 -1.571 0 -1.571 world camera_optical_frame" />
+
+</launch>

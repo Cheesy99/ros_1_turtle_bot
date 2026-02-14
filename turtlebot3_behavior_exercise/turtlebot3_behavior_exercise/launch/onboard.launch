@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="ground_truth" default="False" />
+
+  <!-- launch ik exercise -->
+  <include file="$(find turtlebot3_ik_solver_exercise)/launch/start_robot.launch" />
+
+  <!-- launch diff drive exercise -->
+  <include file="$(find turtlebot3_diff_drive_exercise)/launch/start_robot.launch">
+    <arg name="ground_truth" value="$(arg ground_truth)" />
+  </include>
+
+  <!-- launch ball tracking exercise -->
+  <include file="$(find turtlebot3_ball_tracking_exercise)/launch/start_robot.launch" />
+</launch>
